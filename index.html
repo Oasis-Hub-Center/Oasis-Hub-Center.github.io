@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#060a18">
+    <meta name="description" content="Oasis — one launcher, every world.">
+    <title>Oasis — Enter New Worlds</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="grid" aria-hidden="true"></div>
+    <div class="aurora aurora-one" aria-hidden="true"></div>
+    <div class="aurora aurora-two" aria-hidden="true"></div>
+
+    <div class="stars" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <div class="orbit orbit-one" aria-hidden="true"></div>
+    <div class="orbit orbit-two" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#" aria-label="Oasis home">
+            <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 4 44 40H4L24 4Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+                <circle cx="24" cy="27" r="7" fill="#07101f" stroke="currentColor" stroke-width="3"/>
+            </svg>
+            <span>OASIS</span>
+        </a>
+
+        <div class="top-status">
+            <span class="status-dot"></span>
+            <span>V1 SYSTEM ONLINE</span>
+        </div>
+    </header>
+
+    <main class="hero">
+        <aside class="side-card side-card-left float-layer" data-depth="0.7" aria-hidden="true">
+            <span class="side-number">03</span>
+            <span class="side-label">WORLDS<br>ONLINE</span>
+            <div class="side-line"></div>
+        </aside>
+
+        <aside class="side-card side-card-right float-layer" data-depth="0.45" aria-hidden="true">
+            <span class="world-line">OREBOUND</span>
+            <span class="world-line">BLACK VECTOR</span>
+            <span class="world-line">VASTBORN</span>
+        </aside>
+
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span></span>
+                THE HOME OF NEW WORLDS
+                <span></span>
+            </div>
+
+            <h1>Oasis</h1>
+
+            <p class="hero-copy">
+                One launcher. Every world.<br>
+                Your next adventure starts here.
+            </p>
+
+            <a
+                class="download-button"
+                id="downloadButton"
+                href="./OasisSetup.exe"
+                download="OasisSetup.exe"
+            >
+                <span class="button-backdrop"></span>
+                <span class="button-shine"></span>
+                <span class="button-content">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span id="downloadLabel">DOWNLOAD OASIS</span>
+                </span>
+            </a>
+
+            <div class="download-meta">
+                <span>WINDOWS</span>
+                <i></i>
+                <span>FREE</span>
+                <i></i>
+                <span>VERSION ONE</span>
+            </div>
+        </div>
+
+        <div class="edge-copy" aria-hidden="true">
+            <span>OASIS NETWORK</span>
+            <i></i>
+            <span>EST. 2026</span>
+        </div>
+    </main>
+
+    <footer>
+        <span>BUILT FOR THE WORLDS STILL TO COME</span>
+        <span class="footer-code">OASIS // 001</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
